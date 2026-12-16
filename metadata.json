@@ -1,0 +1,6 @@
+{
+  "name": "MAPWORLD",
+  "description": "Interactive world geography explorer with Leaflet, OpenStreetMap, satellite imagery, and Nominatim global search.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
